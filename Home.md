@@ -1,5 +1,6 @@
 # Background Information
 * Phet Interaction Simulations, https://phet.colorado.edu/
+* [Slack Channel link](https://diagram2018codesprint.slack.com/messages/CAVCJ3V9P)
 
 # Possible Ideas
 * Smoothing function for draggable items. Create a function that can take in array of xy coordinates and return an array of xy coords smoothened to a coherent path.  As a simplification, think of it as the smoothing of a curve; the first path is a person moving a mouse and then we "untangle" the movements to produce the user's "intention." Maybe using Kalman filtering? Then possibly plug this into PhET Simulation scaffolding to see it in action.
